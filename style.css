@@ -1,0 +1,191 @@
+body {
+    background-color: rgb(87, 177, 177);
+}
+
+.soleil {
+    width: 160px;
+    height: 160px;
+    background-color: rgb(231, 228, 16);
+    margin-left: 15px;
+    border-radius: 50%;
+    margin-top: 15px;
+    border: 2px solid white;
+}
+
+.nuage {
+    width: 210px;
+    height: 50px;
+    background-color: white;
+    border-radius: 30px;
+    margin-left: 70%;
+    display: flex;
+    animation: 5s bouger infinite alternate;
+
+}
+
+.nuage1 {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    border-radius: 50%;
+    margin-left: 50px;
+    margin-top: -30px;
+    position: absolute;
+    margin-left: 100px;
+}
+
+.nuage2 {
+    width: 90px;
+    height: 90px;
+    background-color: white;
+    border-radius: 50%;
+    margin-left: 30px;
+    margin-top: -40px;
+    position: relative;
+}
+
+.nuage3 {
+    width: 210px;
+    height: 50px;
+    background-color: white;
+    border-radius: 30px;
+    margin-left: 40%;
+    display: flex;
+    margin-top: -85px;
+    animation: 5s bouger infinite alternate;
+}
+
+.nuage4 {
+
+    width: 90px;
+    height: 90px;
+    background-color: white;
+    border-radius: 50%;
+    margin-left: 30px;
+    margin-top: -40px;
+    position: relative;
+}
+
+.nuage5 {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    border-radius: 50%;
+    margin-left: 50px;
+    margin-top: -30px;
+    position: absolute;
+    margin-left: 100px;
+}
+
+.nuage6 {
+    width: 210px;
+    height: 50px;
+    background-color: white;
+    border-radius: 30px;
+    margin-top: 160px;
+    margin-left: 84%;
+    display: flex;
+    animation: 5s bouger infinite alternate;
+}
+
+.nuage7 {
+    width: 90px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: white;
+    margin-left: 25px;
+    margin-top: -35px;
+    position: relative;
+}
+
+.nuage8 {
+    width: 100px;
+    height: 100px;
+    background-color: white;
+    border-radius: 50%;
+    margin-top: -55px;
+    position: absolute;
+    margin-left: 90px;
+}
+
+.nuage9 {
+    width: 210px;
+    height: 50px;
+    background-color: white;
+    border-radius: 30px;
+    margin-top: 110px;
+    margin-left: 10%;
+    display: flex;
+    animation: 5s bouger infinite alternate;
+}
+
+.nuage10 {
+    width: 70px;
+    height: 85px;
+    border-radius: 50%;
+    background-color: white;
+    margin-left: 25px;
+    margin-top: -35px;
+    position: relative;
+}
+
+.nuage11 {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: white;
+    position: absolute;
+    margin-left: 70px;
+    margin-top: -60px;
+}
+
+.nuage12 {
+    width: 210px;
+    height: 50px;
+    background-color: white;
+    border-radius: 30px;
+    margin-top: -150px;
+    margin-left: 50%;
+    display: flex;
+    animation: 5s bouger infinite alternate;
+}
+
+.nuage13 {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: white;
+    position: absolute;
+    margin-left: 60px;
+    margin-top: -60px;
+   
+}
+
+.nuage14 {
+    width: 70px;
+    height: 85px;
+    border-radius: 50%;
+    background-color: white;
+    margin-left: 25px;
+    margin-top: -35px;
+    position: relative;
+   
+}
+
+.nuage15 {
+    width: 70px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: white;
+    margin-left: 70px;
+    margin-top: -35px;
+    position: relative;
+    
+}
+@keyframes bouger {
+    0%{
+       
+    }
+   
+}
+
